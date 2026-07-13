@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-RULS890221HMCZNL01
+RULS890221HMCZNL01
